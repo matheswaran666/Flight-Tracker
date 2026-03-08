@@ -1,0 +1,262 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+
+html,body{
+    width: 100%;
+    min-height: 100vh;
+}
+
+body>div{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body>div>div>:nth-child(2){
+    margin: 5% 0;
+    margin-top: 10%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+}
+
+.heading{
+    position: absolute;
+    top: 5%;
+    margin: 0 !important;
+    font-size: 30px;
+    font-weight: 900;
+}
+body>div>div{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+body>div>div>div{
+    width: 100%;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    
+}
+.input{
+    background-color: black;
+
+}
+div>div:has(>input){
+    width: 100%;
+}
+body>div>div input{
+    width: 90%;
+    padding: 1%;
+    border-radius: 25px;
+    border: none;
+    background: transparent;
+    color: white !important;
+    
+}
+::placeholder{
+    color: white;
+}
+body>div>div input:focus{
+    outline: none;
+}
+
+.details{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: none;
+    
+}
+
+.details>div{
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    overflow: hidden;
+    margin: 5%;
+    transition: all 1s;
+
+}
+.details>div:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.details>div>div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 3%;
+    padding: 3%;
+}
+
+.planeDetails{
+    margin-top: 0 !important;
+    background:black;
+    color: white;
+}
+.planeDetails h1{
+    font-size: 30px ;
+    font-weight: 900;
+}
+.planeDetails>div>:first-child{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5%;
+    color:black;
+    background-color: white;
+    border-radius: 55%;
+    font-weight: 900;
+    margin-right: 2%;
+}
+.status{
+    color:black;
+    background-color: white;
+    border-radius: 15px;
+    padding: 1% 5% ;
+}
+.status h1{ 
+    background: transparent !important;
+    font-size: 18px;
+}
+
+.planeDetails+div{
+    color:black;
+}
+.planeDetails+div+div{
+    justify-content: space-around;
+}
+
+
+.line{
+    background: #e0e0e0;
+    flex-grow: 1;
+    padding: 0.3% 0;
+    margin: 0 2%;
+    position: relative;
+}
+.airlineName{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-wrap: nowrap;
+    
+}
+.flightLogo{
+    position: absolute;
+    left: 40%;
+    bottom: -360%;
+    animation: move 2s infinite alternate-reverse;
+}
+.flightLogo>svg{
+    transform: rotate(90deg);
+}
+
+
+@keyframes move {
+    0%{
+        transform: translate(0px);
+    }
+    100%{
+        transform: translate(100%);   
+    }
+
+}
+
+.det p {
+    color: #5f6368;
+    font-weight: 900;
+    font-size: 18px;
+    margin-bottom: 5%;
+}
+
+.det{
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.det{
+    background: #f8f9fa;
+    padding: 2% 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #202124 !important;
+    transition: all 1s;
+
+}
+.det:hover{
+    transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-wrap: nowrap !important;
+    width: 10%;
+
+}
+.buttons>button{
+    border: none;
+    font-weight: 900;
+}
+.buttons>:first-child{
+    padding: 15%;
+    background-color: rgb(255, 255, 255);
+}
+.buttons>:last-child{
+    padding: 15%;
+    background-color:#000000;
+    color: white;
+}
+
+
+
+.loading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    background-color: #000000;
+}
+
+.error{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 25px;
+    padding: 5%;
+    background-color: black !important;
+
+}
+.error>:first-child{
+    color: rgb(255, 0, 0);
+}
+.error>:nth-child(2){
+    color: rgb(255, 0, 0);
+    margin-top: 3%;
+}
+
+
